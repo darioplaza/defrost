@@ -1,0 +1,4 @@
+# Ignorar archivos temporales / bytecode en scripts
+__pycache__/
+*.py[cod]
+*.swp

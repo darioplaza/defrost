@@ -1,0 +1,5 @@
+# Ignorar cachés y artefactos de tests
+__pycache__/
+.pytest_cache/
+*.py[cod]
+coverage.xml

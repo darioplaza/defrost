@@ -1,0 +1,7 @@
+# Ignorar bytecode y logs del paquete
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.so
+*.log

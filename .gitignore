@@ -1,0 +1,39 @@
+# Ignorar artefactos comunes de Python y del entorno
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.so
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+env.bak/
+
+# Cachés y reportes
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDEs y OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs y secretos
+logs/
+*.log
+.env
+
+# Dependencias instaladas localmente
+*.egg
